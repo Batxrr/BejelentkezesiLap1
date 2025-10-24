@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bejelentkezési Lap</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><a href="#" class="logo-link" data-tab="kezdolap">Dechatlon</Label></a></div>
+                <ul class="nav-tabs">
+                    <li><a href="#" class="tab-link active" data-tab="kezdolap">Kezdőlap</a></li>
+
+                    <li><a href="#" class="tab-link" data-tab="contact">Kapcsolat</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="icon-btn" id="profil-gomb">👤</button>
+                    <button class="icon-btn" id="kosar-gomb">🛒<span class="kosar-szam">0</span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-tartalom" style="display: none;">
+        <div class="container">
+            <div id="kezdolap" class="tab-content active">
+                <h1>Üdvözlünk a Dechatlon webárúházában!</h1>
+
+
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="10e60392-03d3-4423-b49f-6d9d9e19b42a_c255c14c9.avif"
+                                alt="Röplabda Molten V5M1500">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Röplabda Molten V5M1500</h3>
+                            <div class="product-price">7.990 Ft</div>
+                            <button class="add-to-cart" data-id="1" data-name="Röplabda Molten V5M1500"
+                                data-price="7990 ">
+                                Kosárba teszem
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="ua-undeniable-50-duffle-lg.avif" alt="UA Undeniable 5.0 Duffle XS">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Undeniable 5.0 Duffle XS</h3>
+                            <div class="product-price">14.990 Ft</div>
+                            <button class="add-to-cart" data-id="2" data-name="UA Undeniable 5.0 Duffle XS"
+                                data-price="14990">
+                                Kosárba teszem
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="baseballsapka-mlb-new-york-yankees.avif" alt="Baseballsapka MLB New York Yankees">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name"> MLB New York Yankees</h3>
+                            <div class="product-price">8.950 Ft</div>
+                            <button class="add-to-cart" data-id="3" data-name="Baseballsapka MLB New York Yankees"
+                                data-price="5990">
+                                Kosárba teszem
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="okosora-gps-es-900-by-coros.avif" alt="900 by Coros">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">900 by Coros</h3>
+                            <div class="product-price">84.990 Ft</div>
+                            <button class="add-to-cart" data-id="4" data-name="900 by Coros" data-price="84990">
+                                Kosárba teszem
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div id="contact" class="tab-content">
+                <h1>Kapcsolat</h1>
+                <p style="margin-bottom: 20px;">Kérdésed van? Írj nekünk! Csapatunk 24 órán belül válaszol minden
+                    üzenetre.</p>
+                <form id="kapcsolat-urlap">
+                    <div class="form-group">
+                        <label for="nev">A neved</label>
+                        <input type="text" id="nev" name="nev" placeholder="Hogy szólítsunk?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email címed</label>
+                        <input type="email" id="email" name="email" placeholder="Ezen az email címen válaszolunk"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="uzenet">Üzeneted</label>
+                        <textarea id="uzenet" name="uzenet" placeholder="Miben segíthetünk?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Üzenet küldése</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer id="app-lab" style="display: none;">
+        <div class="container footer-content">
+            <div class="footer-column">
+                <h3>Vásárlói információk</h3>
+                <ul>
+                    <li><a href="#">Segítség</a></li>
+                    <li><a href="#">Szállítás és csere</a></li>
+                    <li><a href="#">Garancia</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Rólunk</h3>
+                <ul>
+                    <li><a href="#">Történetünk</a></li>
+                    <li><a href="#">Üzleteink</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Közösség</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 CalcMaster. All rights reserved.
+            <div class="watermark">Készítette: Kiss Bátor,Ferencz Soma,Baumgartner Dávid</Data></div>
+        </div>
+    </footer>
+
+    <div id="profil-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" id="profil-bezar-gomb"></button>
+            <div class="profil-fejlec">
+                <div class="profil-avatar">👤</div>
+                <div class="profil-info">
+                    <div class="profil-nev">Vendég Felhasználó</div>
+                    <div class="profil-email">Kérlek, jelentkezz be</div>
+                </div>
+            </div>
+            <form id="profil-urlap">
+                <div id="bejelentkezes-mezok">
+                    <div class="form-group">
+                        <label for="bejelentkezes-email">Email</label>
+                        <input type="email" id="bejelentkezes-email" name="bejelentkezes-email"
+                            placeholder="Add meg az email címed" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="bejelentkezes-jelszo">Jelszó</label>
+                        <input type="password" id="bejelentkezes-jelszo" name="bejelentkezes-jelszo"
+                            placeholder="Add meg a jelszavad" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="elfelejtett-jelszo">
+                        <a href="#" id="elfelejtett-jelszo-link">Elfelejtetted a jelszavad?</a>
+                    </div>
+                    <button type="submit" class="btn" id="bejelentkezes-gomb">Bejelentkezés</button>
+                    <div class="form-footer">
+                        <p>Nincs még fiókod? <a href="#" id="regisztracio-valtas">Regisztráció</a></p>
+                    </div>
+                </div>
+
+                <div id="regisztracio-mezok" style="display: none;">
+                    <div class="form-group">
+                        <label for="regisztracio-vezeteknev">Vezetéknév</label>
+                        <input type="text" id="regisztracio-vezeteknev" name="regisztracio-vezeteknev"
+                            placeholder="Add meg vezetékneved" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="regisztracio-keresztnev">Keresztnév</label>
+                        <input type="text" id="regisztracio-keresztnev" name="regisztracio-keresztnev"
+                            placeholder="Add meg keresztneved" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="regisztracio-email">Email</label>
+                        <input type="email" id="regisztracio-email" name="regisztracio-email"
+                            placeholder="Add meg az email címed" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="regisztracio-telefon">Telefonszám</label>
+                        <input type="tel" id="regisztracio-telefon" name="regisztracio-telefon"
+                            placeholder="Add meg a telefonszámod (10 jegyű)" pattern="[0-9]{10}" required>
+                        <span class="validation-message"></span>
+                        <small class="input-hint">PL: 0612345678</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="regisztracio-jelszo">Jelszó</label>
+                        <input type="password" id="regisztracio-jelszo" name="regisztracio-jelszo"
+                            placeholder="Hozzon létre egy jelszót" required>
+                        <span class="validation-message"></span>
+                        <small class="input-hint">Minimum 8 karakter,egy betű,egy szám</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="regisztracio-jelszo-megerosites">Jelszó Megerősítése</label>
+                        <input type="password" id="regisztracio-jelszo-megerosites"
+                            name="regisztracio-jelszo-megerosites" placeholder="Erősítsd meg a jelszavad" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <button type="submit" class="btn" id="regisztracio-gomb">Regisztráció</button>
+                    <div class="form-footer">
+                        <p>Már van fiókod? <a href="#" id="bejelentkezes-valtas">Bejelentkezés</a></p>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="kosar-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" id="kosar-bezar-gomb"></button>
+            <h2>Bevásárlókosár</h2>
+            <div id="kosar-termekek"></div>
+            <div id="ures-kosar-uzenet" class="empty-cart-message">
+                A kosarad még üres. Nézz körül a kínálatunkban!
+            </div>
+            <div class="kosar-osszeg">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                    <span>Részösszeg:</span>
+                    <span id="kosar-reszosszeg">0 Ft</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                    <span>ÁFA (27%):</span>
+                    <span id="kosar-afa">0 Ft</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2em;">
+                    <span>Végösszeg:</span>
+                    <span id="kosar-vegosszeg">0 Ft</span>
+                </div>
+                <button class="btn" id="fizetes-gomb">Tovább a fizetéshez</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fizetés/Checkout modal -->
+    <div id="fizetes-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" id="fizetes-bezar-gomb"></button>
+            <h2>Fizetés és szállítás</h2>
+            <form id="fizetes-urlap">
+                <div class="form-group">
+                    <label for="szallitasi-nev">Teljes név</label>
+                    <input type="text" id="szallitasi-nev" placeholder="Kiss Péter" required>
+                </div>
+                <div class="form-group">
+                    <label for="szallitasi-utca">Utca</label>
+                    <input type="text" id="szallitasi-utca" placeholder="Minta utca" required>
+                    <span class="validation-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="szallitasi-hazszam">Házszám</label>
+                    <input type="text" id="szallitasi-hazszam" placeholder="1" required>
+                    <span class="validation-message"></span>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="szallitasi-varos">Város</label>
+                        <input type="text" id="szallitasi-varos" placeholder="Budapest" required>
+                        <span class="validation-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="szallitasi-irsz">Irányítószám</label>
+                        <input type="text" id="szallitasi-irsz" placeholder="1111" required>
+                        <span class="validation-message"></span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="szamlazasi-email">Email</label>
+                    <input type="email" id="szamlazasi-email" placeholder="pelda@email.hu" required>
+                </div>
+
+                <h3 style="margin: 20px 0 10px;">Bankkártya adatok</h3>
+                <div class="form-group">
+                    <label for="kartya-szam">Kártyaszám</label>
+                    <input type="text" id="kartya-szam" inputmode="numeric" maxlength="19"
+                        placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kartya-lejarat">Lejárat (HH/ÉÉ)</label>
+                        <input type="text" id="kartya-lejarat" maxlength="5" placeholder="08/27" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="kartya-cvv">CVV</label>
+                        <input type="password" id="kartya-cvv" maxlength="4" placeholder="123" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" id="fizetes-bekuld">Fizetés</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scipts.js" defer></script>
+
+
+
+</body>
+
+</html>
